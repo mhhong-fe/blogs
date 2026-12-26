@@ -98,6 +98,8 @@ function generateSidebar(dirPath, basePath = "") {
             items.push({
                 text: title ? title.split("｜")[0].trim() : path.basename(file, ".html"),
                 link,
+                // 让浏览器直接加载独立 HTML，跳过 VitePress 客户端路由。
+                target: "_self",
             });
         });
     }
@@ -159,7 +161,10 @@ function generateConfig() {
         // 只有静态教材的分类也直接指向首篇文章。
         if (navItem.link === `/${navItem.text}/`) {
             const firstArticle = sidebar[`/${navItem.text}/`].find((item) => item.link);
-            if (firstArticle) navItem.link = firstArticle.link;
+            if (firstArticle) {
+                navItem.link = firstArticle.link;
+                if (firstArticle.target) navItem.target = firstArticle.target;
+            }
         }
     });
 

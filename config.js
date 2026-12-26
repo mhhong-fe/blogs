@@ -22,7 +22,13 @@ module.exports = {
     },
     {
       "text": "408",
-      "link": "/408/408_PV同步互斥模板_交互教材.html"
+      "link": "/408/408_PV同步互斥模板_交互教材.html",
+      "target": "_self"
+    },
+    {
+      "text": "AI学习",
+      "link": "/AI学习/学习规划.html",
+      "target": "_self"
     },
     {
       "text": "算法",
@@ -123,23 +129,35 @@ module.exports = {
     "/408/": [
       {
         "text": "408 操作系统 · PV 同步互斥模板",
-        "link": "/408/408_PV同步互斥模板_交互教材.html"
+        "link": "/408/408_PV同步互斥模板_交互教材.html",
+        "target": "_self"
       },
       {
         "text": "408 数据结构 · C 语言算法模板",
-        "link": "/408/408_数据结构算法代码模板_交互教材.html"
+        "link": "/408/408_数据结构算法代码模板_交互教材.html",
+        "target": "_self"
       },
       {
         "text": "外部排序完全指南",
-        "link": "/408/external-sort.html"
+        "link": "/408/external-sort.html",
+        "target": "_self"
       },
       {
         "text": "408 · 2022 第43题 | CPU 数据通路与控制通路交互教材",
-        "link": "/408/数据通路-控制通路.html"
+        "link": "/408/数据通路-控制通路.html",
+        "target": "_self"
       },
       {
         "text": "32 位访存全流程 · 交互教材",
-        "link": "/408/访存流程.html"
+        "link": "/408/访存流程.html",
+        "target": "_self"
+      }
+    ],
+    "/AI学习/": [
+      {
+        "text": "AI 学习规划 · 2027 复试准备",
+        "link": "/AI学习/学习规划.html",
+        "target": "_self"
       }
     ],
     "/算法/": [
